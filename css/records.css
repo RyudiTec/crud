@@ -1,0 +1,45 @@
+.records{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.records thead{
+    background: var(--secondary-color);
+}
+
+.records th{
+    padding: 14px;
+    text-align: left;
+    font-size: 1rem;
+    color: var(--dark);
+}
+
+.records td{
+    padding: 14px;
+    border-top: 1px solid var(--gray);
+}
+
+.records tr:hover{
+    background: #f9fafb;
+}
+
+
+
+@media(max-width:480px){
+    .records thead{
+        display: none;
+    }
+
+    .records tr{
+        display: block;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,.08);
+    }
+
+    .records td{
+        display: flex;
+        justify-content: space-between;
+        padding: 12px;
+    }
+}
