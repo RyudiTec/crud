@@ -7,3 +7,5 @@ No JavaScript, trabalhei a lógica para adicionar novos dados, mostrar a lista n
 Em alguns testes, utilizei o localStorage para salvar os dados no navegador, evitando que as informações se percam ao recarregar a página.
 
 Esse projeto foi importante para entender melhor formulários, manipulação do DOM, arrays, eventos e o funcionamento básico de sistemas reais de cadastro.
+
+visite meu crud (lista) https://ryuditec.github.io/crud/
